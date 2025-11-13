@@ -1,0 +1,18 @@
+
+[
+    {
+      "title": "Le genre des noms",
+      "content": "En français, chaque nom est soit masculin soit féminin. Généralement, les noms masculins utilisent 'le' ou 'un', tandis que les noms féminins utilisent 'la' ou 'une'.",
+      "example": "Le chat (masculin), La maison (féminin)"
+    },
+    {
+      "title": "Les verbes du premier groupe",
+      "content": "Les verbes qui se terminent par -er au infinitif appartiennent au premier groupe. Ils suivent un modèle régulier de conjugaison.",
+      "example": "Aimer: j'aime, tu aimes, il/elle aime, nous aimons, vous aimez, ils/elles aiment"
+    },
+    {
+      "title": "Les adjectifs",
+      "content": "Les adjectifs s'accordent en genre et en nombre avec le nom qu'ils qualifient. On ajoute généralement -e pour le féminin et -s pour le pluriel.",
+      "example": "Grand (masc. sing.), grande (fém. sing.), grands (masc. plur.), grandes (fém. plur.)"
+    }
+  ]

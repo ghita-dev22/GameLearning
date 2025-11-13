@@ -1,0 +1,18 @@
+
+{
+    "french": [
+      "bonjour", "chat", "chien", "maison", "école", "livre", "ami", "voiture", 
+      "pomme", "banane", "orange", "table", "chaise", "fenêtre", "porte", "jardin"
+    ],
+    "english": [
+      "hello", "cat", "dog", "house", "school", "book", "friend", "car",
+      "apple", "banana", "orange", "table", "chair", "window", "door", "garden"  
+    ],
+    "sentence_templates": [
+      "J'aime jouer avec mon [WORD].",
+      "Dans ma [WORD], il y a beaucoup de choses.",
+      "Le [WORD] est un animal domestique.",
+      "Ma [WORD] est très grande.",
+      "Je mange une [WORD] tous les jours."
+    ]
+  }
